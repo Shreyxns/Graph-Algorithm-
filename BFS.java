@@ -124,7 +124,6 @@ public class BFS {
         System.out.println(ans);
     }
 
-    // 2. Level Order BFS
     static void LevelOrder(int n, int source, ArrayList<ArrayList<Integer>> adj) {
 
         boolean[] vis = new boolean[n + 1];
@@ -154,7 +153,6 @@ public class BFS {
         }
     }
 
-    // 3. Shortest Distance BFS
     static void shortestdist(int n, int source, ArrayList<ArrayList<Integer>> adj) {
 
         int[] dist = new int[n + 1];
@@ -195,7 +193,6 @@ public class BFS {
             adj.add(new ArrayList<>());
         }
 
-        // Edge input
         for (int i = 0; i < e; i++) {
             int u = sc.nextInt();
             int v = sc.nextInt();
@@ -204,7 +201,6 @@ public class BFS {
             adj.get(v).add(u);
         }
 
-        // Print adjacency list
         for (int i = 1; i <= n; i++) {
             System.out.println(i + " -> " + adj.get(i));
         }
